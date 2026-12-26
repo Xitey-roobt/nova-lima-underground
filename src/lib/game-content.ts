@@ -1,6 +1,6 @@
 // Replace empty URLs only with verified, official files and community links.
 export const gameConfig = {
-  installerUrl: '',
+  installerUrl: 'https://github.com/Xitey-roobt/nova-lima-underground/releases/download/v1.0/nova-lima-fps-windows.zip',
   musicUrl: '',
   musicVideoId: 'pZa9bfFkl2w',
   // Arquivo do jogo dentro da pasta public/
