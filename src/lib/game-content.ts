@@ -2,6 +2,9 @@
 export const gameConfig = {
   installerUrl: '',
   musicUrl: '',
+  musicVideoId: 'pZa9bfFkl2w',
+  // Arquivo do jogo dentro da pasta public/
+  localInstaller: '/jogo.zip',
   appleEnabled: false,
   community: { discord: '', youtube: '', instagram: '', contact: '' },
 };
