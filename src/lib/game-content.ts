@@ -1,0 +1,13 @@
+// Replace empty URLs only with verified, official files and community links.
+export const gameConfig = {
+  installerUrl: '',
+  musicUrl: '',
+  appleEnabled: false,
+  community: { discord: '', youtube: '', instagram: '', contact: '' },
+};
+export function officialUrl(value: string): string | null {
+  try { const url = new URL(value); return url.protocol === 'https:' ? url.href : null; } catch { return null; }
+}
+export function validProfile(name: string, avatar: string): boolean {
+  return name.trim().length > 0 && name.trim().length <= 40 && (avatar === '' || officialUrl(avatar) !== null);
+}

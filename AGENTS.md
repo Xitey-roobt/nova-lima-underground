@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start with the home experience in src/routes/index.tsx and reusable UI in src/components; preserve file-based routing for maintainability.
+- Keep official media and availability URLs in src/lib/game-content.ts and CDN pointers in src/assets; missing assets must remain visibly unavailable rather than simulated.
+- Use Lovable Cloud for Google/Apple accounts and owner-only profiles; never store player profiles in browser storage.
