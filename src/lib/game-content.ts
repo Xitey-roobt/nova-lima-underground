@@ -4,7 +4,7 @@ export const gameConfig = {
   musicUrl: '',
   musicVideoId: 'pZa9bfFkl2w',
   // Arquivo do jogo dentro da pasta public/
-  localInstaller: '/jogo.zip',
+  localInstaller: '/nova-lima-fps-windows.zip',
   appleEnabled: false,
   community: { discord: '', youtube: '', instagram: '', contact: '' },
 };
